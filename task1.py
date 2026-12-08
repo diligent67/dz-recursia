@@ -1,4 +1,6 @@
 def count_digit(num, dig):
+    if num < 0:
+        return False
     if num < 10:
         if num == dig:
             return 1
@@ -9,4 +11,4 @@ def count_digit(num, dig):
         return 1 + count_digit(num//10, dig)
     else:  
         return count_digit(num//10, dig)
-print(count_digit(67676,7))
+print(count_digit(-23,7))
